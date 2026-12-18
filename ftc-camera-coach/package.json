@@ -1,0 +1,18 @@
+{
+  "name": "ftc-camera-coach",
+  "version": "1.0.0",
+  "description": "폰 카메라 + Claude Code + OnBot Java 실시간 코칭",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0",
+    "selfsigned": "^5.5.0",
+    "ws": "^8.23.3"
+  }
+}
